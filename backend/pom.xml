@@ -134,13 +134,13 @@
 		<dependency>
 			<groupId>software.amazon.awssdk</groupId>
 			<artifactId>s3</artifactId>
-			<version>2.59.9</version>
+			<version>2.59.16</version>
 		</dependency>
 		<!-- GitLab's feature flags speak the Unleash protocol. -->
 		<dependency>
 			<groupId>io.getunleash</groupId>
 			<artifactId>unleash-client-java</artifactId>
-			<version>12.3.2</version>
+			<version>12.3.3</version>
 		</dependency>
 
 		<dependency>
